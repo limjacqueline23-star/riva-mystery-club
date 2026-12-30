@@ -18,3 +18,6 @@
 .pk-description-card b{color:#e5c7ff;font-size:13px}
 .pk-description-card p{margin:7px 0 0;color:#f7efff;font-size:14px;line-height:1.55;white-space:pre-wrap}
 @media(max-width:650px){.pk-candidate-list{grid-template-columns:1fr}.pk-phase1{padding:14px}.pk-description-input{min-height:105px}}
+
+.pk-voting{margin-top:18px;padding:16px;border:1px solid rgba(169,130,255,.35);border-radius:16px;background:rgba(120,82,190,.08)}
+.pk-voting h3{margin-top:0}.pk-voting select{width:100%;margin:8px 0 12px}.pk-voting button{width:100%}
