@@ -21,3 +21,8 @@
 
 .pk-voting{margin-top:18px;padding:16px;border:1px solid rgba(169,130,255,.35);border-radius:16px;background:rgba(120,82,190,.08)}
 .pk-voting h3{margin-top:0}.pk-voting select{width:100%;margin:8px 0 12px}.pk-voting button{width:100%}
+
+.pk-resolution{margin-top:16px;padding:16px;border:1px solid rgba(169,130,255,.5);border-radius:16px;background:rgba(120,82,190,.13);line-height:1.55}
+.pk-resolution h3{margin:0 0 10px;color:#eddaff}
+.pk-resolution .pk-win{margin:16px 0;color:#f4d8ff;text-align:center}
+.pk-resolution button{width:100%;margin-top:10px}
